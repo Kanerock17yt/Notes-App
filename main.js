@@ -1,3 +1,11 @@
+function credits() {
+    const credits = {
+        "Creator": "Kane_rock17yt"
+    };
+
+    return credits;
+}
+
 class NotesApp {
   constructor() {
     this.notes = JSON.parse(localStorage.getItem("notes")) || [];
@@ -214,3 +222,4 @@ class NotesApp {
 }
 
 new NotesApp();
+console.log(credits());
